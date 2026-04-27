@@ -18,11 +18,13 @@ Two approaches are implemented:
 ---
 
 ## Project Structure
+```
 Argument-Matcher/
 ├── notebooks/
 │   ├── NaiveArgumentMatcher.ipynb
 │   └── LLMArgumentMatcher.ipynb
 ├── README.md
+```
 ---
 
 ## Tech Stack
